@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hola a todos, soy Álvaro👋
+Estoy aprendiendo a programar y a utilizar herramientas como:
+-Visual Studios
+-intellij IDEA
+-MySQL
+-Git Bash
+Y esta es mi web: https://github.com/alvaro323nu-web/alvaro323nu-web/edit/main/README.md
 
 <!--
 **alvaro323nu-web/alvaro323nu-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
